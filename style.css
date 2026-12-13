@@ -2,6 +2,8 @@ body {
 font-size: 12px;
 font-family: Verdana, Arial, Helvetica, sans-serif;
 background-color: #eee;
+margin: 0;
+padding: 0;
 }
 a:link, a:visited, a:active{
 color: #000;
@@ -67,6 +69,8 @@ header {
     main {
         grid-template-rows: min-content min-content 1fr;
         grid-template-columns: 1fr;
+	padding: 0.5em;
+	box-sizing: border-box;
     }
     header {
         grid-column: auto;
