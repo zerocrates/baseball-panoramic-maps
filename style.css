@@ -61,6 +61,8 @@ main {
     width: 100%;
     grid-template-rows: min-content 1fr;
     grid-template-columns: max-content 1fr;
+    padding: 0.5em;
+    box-sizing: border-box;
 }
 header {
     grid-column: span 2;
@@ -69,8 +71,6 @@ header {
     main {
         grid-template-rows: min-content min-content 1fr;
         grid-template-columns: 1fr;
-	padding: 0.5em;
-	box-sizing: border-box;
     }
     header {
         grid-column: auto;
